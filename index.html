@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vanta</title>
+    <title>Vanta Creative Studio — Dirección creativa y escenografía para artistas</title>
+    <meta name="description" content="Identidad visual de álbumes, escenografía, visuales para giras, dirección de arte y merch.">
+    <link rel="stylesheet" href="css/general.css">
     <link rel="stylesheet" href="css/index.css">
     <link rel="shortcut icon" href="media/vanta_tab_icon_transparent.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css">
@@ -15,50 +17,375 @@
     <meta property="og:site_name" content="Vanta Creative Studio">
     <meta property="og:title" content="Vanta Creative Studio — Dirección creativa y escenografía para artistas">
     <meta property="og:description" content="Identidad visual de álbumes, escenografía, visuales para giras, dirección de arte y merch.">
-
-
 </head>
 
-<body>
-   
+<body id="inicio">
     <header class="header">
-        <a class="header__brand" href="#inicio">
-            <img class="header__logo" src="media/vanta_logo.svg" alt="Vanta Creative">
+        <a class="header__brand" href="index.html">
+            <img class="header__logo" src="media/vanta_logo.svg" alt="Vanta Creative Studio, inicio">
         </a>
 
-        <nav class="header__nav">
+        <nav class="header__nav" aria-label="Principal">
             <ul class="header__menu">
-                <li><a class="menu__link" href="trabajo.html">Trabajo</a></li>
-                <li><a class="menu__link" href="servicios.html">Servicios</a></li>
-                <li><a class="menu__link" href="procesos.html">Procesos</a></li>
-                <li><a class="menu__link" href="testimonios.html">Testimonios</a></li>
-                <li><a class="menu__link" href="sobre-nosotros.html">Sobre nosotros</a></li>
+                <li><a class="menu__link" href="trabajo/index.html">Trabajo</a></li>
+                <li><a class="menu__link" href="servicios/index.html">Servicios</a></li>
+                <li><a class="menu__link" href="procesos/index.html">Procesos</a></li>
+                <li><a class="menu__link" href="testimonios/index.html">Testimonios</a></li>
+                <li><a class="menu__link" href="sobre-nosotros/index.html">Sobre nosotros</a></li>
             </ul>
         </nav>
-        
+
         <p class="header__status"><strong>Live stage</strong> / Tour 25</p>
 
-        <a class="btn btn-green header__cta" href="#contacto">Book a tour <i class="ri-arrow-right-long-fill"></i></a>
+        <a class="btn btn-green header__cta" href="contacto/index.html">
+            Book a tour <i class="ri-arrow-right-long-fill" aria-hidden="true"></i>
+        </a>
     </header>
 
-    <section class="hero">
-        <div class="hero__block block">
-            <div class="hero__top">
-                <span class="eyebrow">// Direccion creativa para artistas musicales & tours</span>
+    <main>
+        <section class="hero">
+            <div class="hero__block block">
+                <div class="hero__content">
+                    <div class="hero__top">
+                        <span class="eyebrow">// Dirección creativa para artistas musicales &amp; tours</span>
+                    </div>
+                    <div class="hero__text">
+                        <h1>Creamos la identidad visual y el mundo escénico de los artistas más audaces.</h1>
+                        <p>Conceptualización integral de álbumes, pantallas LED monumentales para estadios, escenografía
+                            cinética y universos visuales inmersivos inspirados en la vanguardia musical global.</p>
+                    </div>
+                    <div class="CTA-buttons">
+                        <a href="contacto/index.html" class="btn btn-green btn--lg">Iniciar proyecto musical</a>
+                        <a href="#proyectos" class="btn btn-purple btn--lg">
+                            Explorar proyectos <i class="ri-arrow-down-line" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <div class="hero__clients">
+                        <small><strong>Clientes:</strong> Festivales / Sellos / Arenas</small>
+                        <small>World tour specs ready</small>
+                    </div>
+                </div>
+
+                <figure class="hero__stage">
+                    <div class="hero__photo">
+                        <img src="media/hero-tour-visuals.webp" alt="Artista en un escenario con pantallas LED y luces láser">
+                        <small class="hero__label">Visuales de gira</small>
+                        <small class="hero__live">En vivo</small>
+                    </div>
+                    <figcaption>
+                        <small>Diseño escénico</small>
+                        <small>Iluminación // Pantallas LED</small>
+                    </figcaption>
+                </figure>
             </div>
-            <div class="hero__content">
-                <div class="hero__text">
-                    <h1>Creamos la identidad visual y el mundo escenico de los artistas mas audaces</h1>
-                    <p>conceptualizacion integral de albumes, pantallas LED monumentales para estadios, escenografia
-                        cinetica y universos visuales inmersivos inspirados en la vanguardia musical</p>
+
+            <a class="hero__bottom" href="#servicios">
+                <small>Stage architecture &amp; audiovisual design</small>
+                <i class="ri-arrow-down-line" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <section class="section section--alt" id="servicios">
+            <div class="block">
+                <div class="section__heading">
+                    <div>
+                        <small class="kicker">[ Sección 01 / Servicios musicales ]</small>
+                        <h2>¿Qué hacemos?</h2>
+                        <p>Diseñamos la identidad de una etapa musical, desde el primer boceto de la portada hasta la última canción de la gira.</p>
+                    </div>
+                    <small>Studio capabilities // 2025–2026</small>
                 </div>
-                <div class="CTA-buttons">
-                    <a href="contacto.html" class="btn btn-green">Inicias Proyecto Musical</a>
-                    <a href="#" class="btn btn-purple">Ver Showreel de tours<i class="ri-arrow-down-long-line"></i></a>
+
+                <div class="services">
+                    <a class="service" href="servicios/index.html#albumes">
+                        <div class="cover">
+                            <img src="media/servicio-albumes.webp" alt="" loading="lazy">
+                            <small>Album art</small>
+                        </div>
+                        <div class="service__text">
+                            <small>01 // Identidad discográfica</small>
+                            <h3>Identidad para álbumes</h3>
+                            <p>Portadas, tipografías y ediciones en vinilo que presentan el sonido del disco antes de escucharlo.</p>
+                        </div>
+                        <small class="card__link">Arte y empaque <i class="ri-arrow-right-up-line" aria-hidden="true"></i></small>
+                    </a>
+                    <a class="service" href="servicios/index.html#escenografia">
+                        <div class="cover">
+                            <img src="media/servicio-escenografia.webp" alt="" loading="lazy">
+                            <small>Stage &amp; LED</small>
+                        </div>
+                        <div class="service__text">
+                            <small>02 // En vivo y tours</small>
+                            <h3>Escenografía y visuales</h3>
+                            <p>Diseño del escenario, luces y animaciones para pantallas LED que siguen el ritmo de cada canción.</p>
+                        </div>
+                        <small class="card__link">Diseño de gira <i class="ri-arrow-right-up-line" aria-hidden="true"></i></small>
+                    </a>
+                    <a class="service" href="servicios/index.html#direccion-arte">
+                        <div class="cover">
+                            <img src="media/servicio-direccion-arte.webp" alt="" loading="lazy">
+                            <small>Music videos</small>
+                        </div>
+                        <div class="service__text">
+                            <small>03 // Cinematografía</small>
+                            <h3>Dirección de arte</h3>
+                            <p>El color, el vestuario y la puesta en escena de cada plano, desde el guion visual hasta el rodaje.</p>
+                        </div>
+                        <small class="card__link">Videoclips <i class="ri-arrow-right-up-line" aria-hidden="true"></i></small>
+                    </a>
+                    <a class="service" href="servicios/index.html#merch">
+                        <div class="cover">
+                            <img src="media/servicio-merch.webp" alt="" loading="lazy">
+                            <small>Tour apparel</small>
+                        </div>
+                        <div class="service__text">
+                            <small>04 // Merch</small>
+                            <h3>Colecciones de gira</h3>
+                            <p>Prendas de edición limitada, pósteres y puntos de venta que acercan el universo del disco a los fans.</p>
+                        </div>
+                        <small class="card__link">Producción textil <i class="ri-arrow-right-up-line" aria-hidden="true"></i></small>
+                    </a>
                 </div>
+                <div class="section__action">
+                    <a class="btn btn-blackest__green btn--lg" href="servicios/index.html">Ver catálogo de servicios
+                        <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="proyectos">
+            <div class="block">
+                <div class="section__heading">
+                    <div>
+                        <small class="kicker">[ Sección 02 / Portafolio musical ]</small>
+                        <h2>Proyectos destacados</h2>
+                        <p>Dos propuestas de escenario para una gira de arenas y un festival al aire libre.</p>
+                    </div>
+                    <small>Tours archive // 2024–2025</small>
+                </div>
+
+                <div class="projects">
+                    <a class="featured" href="trabajo/index.html#nsqk">
+                        <div class="cover">
+                            <img src="media/proyecto-nsqk.webp" alt="" loading="lazy">
+                            <small>Arena tour // Live stage</small>
+                            <small>Pantallas LED y visuales reactivos</small>
+                        </div>
+                        <div class="featured__text">
+                            <div class="featured__meta">
+                                <small>Visuales escénicos</small>
+                                <small>2024 – 2025</small>
+                            </div>
+                            <h3>NSQK — «Roy» World Tour</h3>
+                            <p>Una señal de radio recorre las pantallas de la gira. El bajo fragmenta la imagen y cada canción sintoniza una frecuencia distinta.</p>
+                        </div>
+                        <small class="card__link">Ver proyecto <i class="ri-arrow-right-up-line" aria-hidden="true"></i></small>
+                    </a>
+                    <a class="featured" href="trabajo/index.html#tyler">
+                        <div class="cover">
+                            <img src="media/proyecto-tyler.webp" alt="" loading="lazy">
+                            <small>Festival // Main stage</small>
+                            <small>Escenografía 3D y estructuras inflables</small>
+                        </div>
+                        <div class="featured__text">
+                            <div class="featured__meta">
+                                <small>Dirección de arte</small>
+                                <small>2024</small>
+                            </div>
+                            <h3>Tyler, The Creator — Camp Flog Gnaw</h3>
+                            <p>Una feria a escala de estadio. Entre letreros, estructuras inflables y luces de neón, el artista recorre las calles de un barrio imaginario.</p>
+                        </div>
+                        <small class="card__link">Ver proyecto <i class="ri-arrow-right-up-line" aria-hidden="true"></i></small>
+                    </a>
+                </div>
+                <div class="section__action">
+                    <a class="btn btn-second-purple btn--lg" href="trabajo/index.html">Ver todos los proyectos
+                        <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="procesos">
+            <div class="block">
+                <div class="section__heading">
+                    <div>
+                        <small class="kicker">[ Sección 03 / Metodología musical ]</small>
+                        <h2>Nuestro proceso de trabajo</h2>
+                        <p>Así pasamos de escuchar un disco en el estudio a probar cada cambio de luz con la banda en el escenario.</p>
+                    </div>
+                    <small>Audio to stage // 04 fases</small>
+                </div>
+
+                <div class="steps">
+                    <a class="step" href="procesos/index.html#etapa-1">
+                        <small>Fase 01 // Inmersión</small>
+                        <span class="heading-h2">01</span>
+                        <h3>Escuchar</h3>
+                        <p>Escuchamos las maquetas con el artista y marcamos los momentos que van a definir el concierto.</p>
+                        <small class="card__link">Sesión de escucha <i class="ri-arrow-right-line" aria-hidden="true"></i></small>
+                    </a>
+                    <a class="step" href="procesos/index.html#etapa-2">
+                        <small>Fase 02 // Mundo visual</small>
+                        <span class="heading-h2">02</span>
+                        <h3>Investigar</h3>
+                        <p>Reunimos referencias de cine, fotografía y moda para encontrar la paleta y la textura del proyecto.</p>
+                        <small class="card__link">Referencias <i class="ri-arrow-right-line" aria-hidden="true"></i></small>
+                    </a>
+                    <a class="step" href="procesos/index.html#etapa-3">
+                        <small>Fase 03 // Producción 3D</small>
+                        <span class="heading-h2">03</span>
+                        <h3>Crear</h3>
+                        <p>Modelamos el escenario y probamos las luces, los visuales y las transiciones con las pistas de ensayo.</p>
+                        <small class="card__link">Diseño y pruebas <i class="ri-arrow-right-line" aria-hidden="true"></i></small>
+                    </a>
+                    <a class="step" href="procesos/index.html#etapa-4">
+                        <small>Fase 04 // En vivo</small>
+                        <span class="heading-h2">04</span>
+                        <h3>Entregar</h3>
+                        <p>Ensayamos con el equipo de gira y entregamos las piezas adaptadas a las pantallas y los sistemas de cada sala.</p>
+                        <small class="card__link">Estreno <i class="ri-arrow-right-line" aria-hidden="true"></i></small>
+                    </a>
+                </div>
+                <a href="procesos/index.html" class="steps__link">
+                    <small><i class="ri-equalizer-2-line" aria-hidden="true"></i> Conoce el proceso completo →</small>
+                    <small>Tiempo estimado por gira / 4 a 8 semanas</small>
+                </a>
+            </div>
+        </section>
+
+        <section class="section" id="testimonios">
+            <div class="block review">
+                <div class="section__heading">
+                    <div>
+                        <small class="kicker">[ Sección 04 / Reputación en la industria ]</small>
+                        <h2>Lo que dicen de nosotros</h2>
+                        <p>Una mirada desde el equipo que acompaña a los artistas durante los ensayos, las pruebas de sonido y la gira.</p>
+                    </div>
+                    <small>Production &amp; tour management</small>
+                </div>
+
+                <figure class="review__card">
+                    <div class="review__top">
+                        <small class="kicker">[ Testimonio destacado // World tour ]</small>
+                        <small aria-label="5 de 5 estrellas">★★★★★</small>
+                    </div>
+                    <blockquote>Transformaron nuestro álbum en un universo visual inmersivo que redefinió por completo
+                        los directos de la gira. El público sentía que entraba a otra dimensión desde el primer beat.</blockquote>
+                    <figcaption>
+                        <img src="media/testimonio-avatar.webp" alt="" loading="lazy">
+                        <div>
+                            <strong>Daniel Ortega</strong>
+                            <small>Production &amp; Tour Manager // NSQK</small>
+                        </div>
+                        <a class="kicker" href="trabajo/index.html#nsqk">Ver gira de NSQK ↗</a>
+                    </figcaption>
+                </figure>
+                <div class="section__action">
+                    <a class="btn btn-purple" href="testimonios/index.html">Más testimonios</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="estudio">
+            <div class="block">
+                <div class="section__heading">
+                    <div>
+                        <small class="kicker">[ Sección 05 / El estudio creativo ]</small>
+                        <h2>Sobre el estudio</h2>
+                        <p>Combinamos la cultura de club británica, el diseño editorial y la tecnología escénica en tiempo real.</p>
+                    </div>
+                    <small>Vanta // Studio manifesto</small>
+                </div>
+
+                <div class="studio">
+                    <figure class="studio__image">
+                        <div class="cover">
+                            <img src="media/estudio.webp" alt="El equipo de Vanta en la sala de diseño de escenarios" loading="lazy">
+                            <small>Vanta // Control room</small>
+                        </div>
+                        <figcaption><small>Laboratorio de experimentación visual</small></figcaption>
+                    </figure>
+                    <div class="studio__text">
+                        <h3>Diseñamos lo que perdura cuando las luces del escenario se apagan.</h3>
+                        <p>En Vanta trabajamos juntos directores de arte, animadores 3D, tipógrafos y técnicos de iluminación.
+                            El mismo equipo que diseña la portada del álbum lleva sus colores y sus formas al escenario.</p>
+                        <ul class="studio__stats">
+                            <li><strong class="accent">+45</strong> Giras mundiales</li>
+                            <li><strong class="accent-purple">3</strong> Premios de diseño</li>
+                            <li><strong>8</strong> Años de trayectoria</li>
+                        </ul>
+                        <a class="kicker" href="sobre-nosotros/index.html">Conoce al equipo del estudio →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section booking" id="contacto">
+            <div class="booking__block block">
+                <small class="kicker">[ Nueva era // Reservas ]</small>
+                <h2>¿Tienes un nuevo álbum o gira en mente? Diseñemos tu universo visual.</h2>
+                <p>Cuéntanos el concepto de tu próximo disco, las fechas tentativas de gira o lo que necesitas para el escenario.</p>
+                <a class="btn btn-green btn--xl" href="contacto/index.html">Iniciar conversación
+                    <i class="ri-arrow-right-long-fill" aria-hidden="true"></i></a>
+                <div class="booking__links">
+                    <a href="mailto:booking@vanta.studio"><i class="ri-mail-line" aria-hidden="true"></i> booking@vanta.studio</a>
+                    <a href="mailto:booking@vanta.studio?subject=Llamada%20creativa"><i class="ri-calendar-line" aria-hidden="true"></i> Solicitar llamada creativa</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="block">
+            <div class="footer__columns">
+                <div>
+                    <a href="index.html">
+                        <img class="footer__logo" src="media/vanta_logo.svg" alt="Vanta Creative Studio, inicio">
+                    </a>
+                    <p>Estudio de dirección creativa, diseño de álbumes y escenografía para artistas musicales.</p>
+                    <small class="footer__locations">Londres / Ciudad de México / Los Ángeles</small>
+                </div>
+
+                <div>
+                    <h3>Producción de gira</h3>
+                    <ul class="footer__services">
+                        <li><a href="servicios/index.html#escenografia">Pantallas LED <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
+                        <li><a href="procesos/index.html#etapa-3">Luces y sincronización <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
+                        <li><a href="servicios/index.html#merch">Merch de gira <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
+                        <li><a href="contacto/index.html#preguntas">Preguntas técnicas <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div>
+
+                <nav aria-label="Mapa del sitio">
+                    <h3>Mapa de ruta</h3>
+                    <ul>
+                        <li><a href="trabajo/index.html">Trabajo</a></li>
+                        <li><a href="servicios/index.html">Servicios</a></li>
+                        <li><a href="procesos/index.html">Procesos</a></li>
+                        <li><a href="testimonios/index.html">Testimonios</a></li>
+                        <li><a href="sobre-nosotros/index.html">Sobre nosotros</a></li>
+                        <li><a href="contacto/index.html">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <div>
+                    <h3>Backstage Dispatch</h3>
+                    <p>Recibe bocetos, pruebas de escenario y notas de producción.</p>
+                    <form class="footer__dispatch" action="mailto:booking@vanta.studio?subject=Backstage%20Dispatch" method="post" enctype="text/plain">
+                        <input type="email" name="Suscripción" placeholder="Tu correo" aria-label="Correo para el boletín" required>
+                        <button class="btn btn-green" type="submit">Unirse</button>
+                    </form>
+                    <small>Solicita el alta desde tu correo</small>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <small>© 2025 Vanta Creative Studio</small>
+                <a href="mailto:booking@vanta.studio">booking@vanta.studio</a>
+                <a href="#inicio">Volver arriba ↑</a>
             </div>
         </div>
-    </section>
+    </footer>
 </body>
 
 </html>
