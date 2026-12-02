@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --primary-green: #c6ff33;
+    --secondary-purple: #7D39EB;
+    --tertiary: #F0E9FF;
+    --color-dark: #000000;
+
+    --color-bg: #000000;
+    --color-bg-alt: #0b0b0e;
+    --color-surface: #141419;
+    --color-border: #26262f;
+    --color-text: #ffffff;
+    --color-muted: #c4c4cc;
+    --color-dim: #9a9aa6;
+
+    --glow-green: rgba(198, 255, 51, 0.35);
+    --glow-purple: rgba(125, 57, 235, 0.35);
+
+    /* sizes */
+    /*
+    8 xxs
+    10 xs
+    16 sm
+    32 md
+    64 lg
+    */
+
+    --size-xxs: .5rem;
+    --size-xs: .625rem;
+    --size-sm: 1rem;
+    --size-md: 2rem;
+    --size-lg: 4rem;
+    --size-button: 2.0625rem;
+
+    --size-block: 60.25rem;
+    --size-canvas: 90rem;
+
+    --font-h1: 400 clamp(2.75rem, 7vw, 6rem)/1 "Bebas Neue", sans-serif;
+    --font-h2: 400 clamp(2.5rem, 5vw, 3.75rem)/1.05 "Bebas Neue", sans-serif;
+    --font-h3: 400 clamp(1.625rem, 2.4vw, 2rem)/1.1 "Bebas Neue", sans-serif;
+    --font-h4: 400 clamp(1rem, 5vw, 1.125rem) "Inter", sans-serif;
+    --font-p: 400 1rem/1.6 "Inter", sans-serif;
+    --font-link: 500 .9375rem "Inter", sans-serif;
+    --font-mono: 600 .75rem/1.4 ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Tipografía de títulos y textos */
+
+h1, .heading-h1 {
+    font: var(--font-h1);
+}
+
+h2, .heading-h2 {
+    font: var(--font-h2);
+}
+
+h3, .heading-h3 {
+    font: var(--font-h3);
+}
+
+h4, .heading-h4 {
+    font: var(--font-h4);
+}
+
+h1, h2, h3 {
+    letter-spacing: .025em;
+    text-transform: uppercase;
+    text-wrap: balance;
+}
+
+p, li, .font-p {
+    font: var(--font-p);
+}
+
+small {
+    font: var(--font-mono);
+    font-weight: 400;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--color-dim);
+}
