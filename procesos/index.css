@@ -1,0 +1,113 @@
+/* Navegación por etapas */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--size-sm);
+    margin-top: var(--size-md);
+
+    a {
+        display: flex;
+        align-items: center;
+        gap: var(--size-sm);
+        padding: var(--size-sm);
+        border: 1px solid var(--color-border);
+        background-color: var(--color-surface);
+        font: var(--font-h3);
+        letter-spacing: .025em;
+        transition: border-color 300ms;
+    }
+
+    a:hover {
+        border-color: var(--primary-green);
+    }
+
+    small, i {
+        color: var(--primary-green);
+    }
+
+    i {
+        margin-left: auto;
+        font-size: 1.25rem;
+    }
+}
+
+/* Cada etapa del proyecto */
+
+.phase {
+    display: flex;
+    align-items: center;
+    gap: var(--size-lg);
+
+    img {
+        width: 45%;
+        aspect-ratio: 4 / 3;
+        padding: var(--size-xxs);
+        border: 1px solid var(--color-border);
+        background-color: var(--color-surface);
+    }
+
+    h2, p {
+        margin-top: var(--size-sm);
+    }
+
+    p {
+        color: var(--color-muted);
+    }
+}
+
+.phase--reverse {
+    flex-direction: row-reverse;
+}
+
+.phase__content {
+    flex: 1;
+}
+
+.phase__result {
+    margin-top: var(--size-md);
+    padding: var(--size-sm);
+    background-color: var(--color-surface);
+    border-left: 2px solid var(--secondary-purple);
+
+    small {
+        color: var(--primary-green);
+    }
+
+    p {
+        margin-top: var(--size-xxs);
+        font-size: .9375rem;
+    }
+}
+
+@media (max-width: 1000px) {
+    .steps {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .phase {
+        gap: var(--size-md);
+    }
+}
+
+@media (max-width: 800px) {
+    .phase {
+        flex-direction: column;
+
+        img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+        }
+    }
+}
+
+@media (max-width: 540px) {
+    .steps {
+        grid-template-columns: 1fr;
+        gap: var(--size-xxs);
+
+        a {
+            padding: var(--size-xs) var(--size-sm);
+        }
+    }
+}
