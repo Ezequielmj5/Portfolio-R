@@ -1,0 +1,150 @@
+/* Testimonios */
+
+.page-intro h1 {
+    max-width: 46rem;
+}
+
+.metrics, .quotes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--size-md);
+    margin-top: var(--size-lg);
+}
+
+.metrics li, .quote {
+    padding: var(--size-md);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+}
+
+.metrics {
+    small {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    i {
+        color: var(--primary-green);
+        font-size: 1.5rem;
+    }
+
+    strong {
+        display: block;
+        margin: var(--size-sm) 0;
+        font: var(--font-h2);
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+}
+
+.filters {
+    background: radial-gradient(circle at top left, rgba(198, 255, 51, .08), transparent 30%);
+}
+
+.filters .block > small {
+    margin-right: var(--size-sm);
+}
+
+/* Solo aparecen las opiniones de la disciplina seleccionada. */
+
+#giras:checked ~ .quotes .quote:not(.quote--giras),
+#identidad:checked ~ .quotes .quote:not(.quote--identidad),
+#merch:checked ~ .quotes .quote:not(.quote--merch) {
+    display: none;
+}
+
+.quotes {
+    max-width: 68rem;
+    margin-inline: auto;
+}
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm);
+
+    .kicker {
+        padding: .5rem;
+        background-color: rgba(198, 255, 51, .08);
+    }
+
+    blockquote {
+        line-height: 1.65;
+        margin-bottom: var(--size-sm);
+    }
+
+    figcaption {
+        display: flex;
+        align-items: center;
+        gap: var(--size-sm);
+        margin-top: auto;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--color-border);
+    }
+
+    strong {
+        display: block;
+        font: 1.5rem "Bebas Neue", sans-serif;
+        letter-spacing: .03em;
+    }
+
+    span {
+        padding: .75rem;
+        background-color: var(--color-bg);
+        border: 1px solid var(--color-border);
+        font: var(--font-mono);
+        color: var(--tertiary);
+    }
+}
+
+.quote__rating {
+    font-size: 1rem;
+    letter-spacing: .15em;
+    color: var(--primary-green);
+}
+
+.quote:nth-child(even) {
+    .kicker {
+        background-color: rgba(125, 57, 235, .2);
+    }
+
+    .kicker, .quote__rating {
+        color: var(--tertiary);
+    }
+}
+
+.booking {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm);
+    flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+    .metrics, .quotes {
+        gap: var(--size-sm);
+        margin-top: var(--size-md);
+    }
+
+    .metrics li, .quote {
+        padding: var(--size-sm);
+    }
+
+    .quotes {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .filters .block > small {
+        display: block;
+        margin-bottom: var(--size-sm);
+    }
+}
+
+@media (max-width: 680px) {
+    .metrics, .quotes {
+        grid-template-columns: 1fr;
+    }
+}
