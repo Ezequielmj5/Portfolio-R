@@ -53,9 +53,9 @@
 }
 
 img {
-    display: block;
     max-width: 100%;
-    height: auto;
+    width: 100%;
+    object-fit: cover;
 }
 
 a {
@@ -91,14 +91,227 @@ h1, h2, h3 {
     text-wrap: balance;
 }
 
-p, li, .font-p {
+p, span , li, .font-p {
     font: var(--font-p);
 }
 
-small {
+a, .font-link {
+    font: var(--font-link);
+}
+
+.small {
     font: var(--font-mono);
     font-weight: 400;
     letter-spacing: .08em;
     text-transform: uppercase;
     color: var(--color-dim);
 }
+
+.block {
+    max-width: var(--size-block);
+    margin: 0 auto;
+}
+
+
+.menu-link {
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+}
+
+.block {
+
+}
+
+/* Botones */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--size-sm) var(--size-button);
+    border: 1px solid transparent;
+    gap: var(--size-xxs);
+
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.1;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.07rem;
+    color: var(--color-dark);
+    transition: background-color 300ms, color 300ms;
+    
+    &.btn--lg {
+        font-size: 1.5rem;
+    }
+    
+    &.btn--xl {
+        padding: 1.25rem 2.5rem;
+        font-size: clamp(1.5rem, 3vw, 1.875rem);
+    }
+
+    &.btn-purple {
+        background-color: var(--color-surface);
+        border: 1px solid var(--secondary-purple);
+        color: white;
+
+        &:hover {
+            background-color: var(--secondary-purple);
+        }
+    }
+
+    &.btn-green {
+        background-color: var(--primary-green);
+        box-shadow: 0 0 22px var(--glow-green);
+
+        &:hover {
+            background-color: white;
+            box-shadow: 0 0 28px rgba(255, 255, 255, 0.5);
+        }
+    }
+
+    &.btn-blackest__green {
+        background-color: var(--color-dark);
+        color: var(--primary-green);
+        border: 2px solid var(--primary-green);
+        box-shadow: 0 0 20px rgba(198, 255, 51, 0.25);
+
+        &:hover {
+            background-color: var(--primary-green);
+            color: var(--color-dark);
+        }
+    }
+
+    &.btn-second-purple {
+        background-color: var(--secondary-purple);
+        border: 2px solid var(--secondary-purple);
+        color: white;
+        box-shadow: 0 0 25px rgba(125, 57, 235, 0.4);
+
+        &:hover {
+            background-color: var(--primary-green);
+            border-color: var(--primary-green);
+            color: black;
+        }
+    }
+
+}
+
+/* Celular y tablet: los botones grandes bajan un punto de tamaño */
+@media (max-width: 900px) {
+    .btn.btn--lg {
+        font-size: 1.25rem;
+    }
+}
+
+/* header */
+
+.header {
+    padding: var(--size-md);
+    background-color:var(--color-bg);
+}
+
+.header__block {
+    display: flex;
+    align-items: center;
+    gap: var(--size-md);
+    background-color: var(--color-bg);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.header__logo {
+    max-width: 9.375rem;
+}
+
+.header__menu {
+    display: flex;
+    list-style: none;
+    gap: var(--size-xxs);
+    align-items: center;
+    color: #9a9aa6;
+
+    flex-wrap: wrap;
+}
+
+.Status-n-btn {
+    display: flex;
+    gap: var(--size-sm);
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.Status-badge {
+    display: inline-flex;
+    gap: var(--size-xxs);
+    align-items: center;
+    padding: .25rem .625rem;
+    border: 1px solid #26262f;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.Status-Badge__live {
+    color: var(--primary-green);
+}
+
+.Status-Badge-space {
+    color: var(--color-border);
+}
+
+.Badge-tour {
+    color: var(--color-dim);
+}
+
+/* hero */
+
+.hero {
+    padding: var(--size-lg) var(--size-md);
+    background-image: url("../media/Tyler\ the\ Creator.jpg");
+}
+
+.hero__block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-xs);
+    max-width: var(--size-canvas);
+    height: var(--size-canvas);
+    align-items: start;
+}
+
+.hero__top {
+    display: inline-flex;
+    gap: var(--size-xxs);
+    flex-direction: column;
+    padding: var(--size-xxs) var(--size-sm);
+    background-color: #141419;
+    border: 1px solid var(--secondary-purple);
+    color: #c6ff33;
+    justify-content: start;
+}
+
+.eyebrow {
+    display: flex;
+    gap: var(--size-xs);
+
+
+    &::before {
+        content: "";
+        width: var(--size-xs);
+        height: var(--size-xs);
+        border-radius: 9999%;
+        color: #c6ff33;
+    }
+}
+
+.hero__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.CTA-buttons {
+
+}
+
