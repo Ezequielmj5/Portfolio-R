@@ -1,0 +1,158 @@
+/* Presentación del estudio */
+
+.studio__intro, .studio__story, .studio__culture {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: var(--size-lg);
+}
+
+.studio__intro h1 span {
+    display: block;
+}
+
+.studio__stats, .studio__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--size-sm);
+    margin-top: var(--size-md);
+}
+
+.studio__stats li {
+    padding-left: var(--size-sm);
+    border-left: 2px solid var(--secondary-purple);
+
+    strong {
+        display: block;
+        font: var(--font-h3);
+    }
+}
+
+.section h2 {
+    margin-top: var(--size-sm);
+}
+
+.section p {
+    margin-top: var(--size-sm);
+    color: var(--color-muted);
+}
+
+/* Historia */
+
+.studio__story {
+    margin-top: var(--size-sm);
+    align-items: start;
+
+    figure {
+        min-width: 0;
+        padding: var(--size-xs);
+        background-color: var(--color-surface);
+        border: 1px solid var(--secondary-purple);
+        box-shadow: 0 0 24px var(--glow-purple);
+    }
+
+    img {
+        display: block;
+        aspect-ratio: 4 / 3;
+    }
+
+    figcaption {
+        margin-top: var(--size-xxs);
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    .menu__link {
+        margin-top: var(--size-md);
+        color: var(--primary-green);
+        white-space: normal;
+    }
+}
+
+/* Pilares, equipo y cultura */
+
+.studio__pillar, .team__card, .culture__grid article {
+    min-width: 0;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    padding: 1.5rem;
+
+    p {
+        font-size: .9375rem;
+    }
+}
+
+.studio__pillar span {
+    display: block;
+    margin-bottom: var(--size-sm);
+    color: var(--color-dim);
+}
+
+.studio__pillar:nth-child(even) span {
+    color: var(--secondary-purple);
+}
+
+.team__card {
+    padding: var(--size-sm);
+
+    img {
+        display: block;
+        aspect-ratio: 4 / 3;
+        margin-bottom: var(--size-sm);
+    }
+
+    small {
+        display: block;
+        margin-top: var(--size-xxs);
+        color: var(--primary-green);
+    }
+}
+
+.studio__culture {
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+}
+
+.culture__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--size-sm);
+
+    h3 {
+        font-size: 1.5rem;
+        color: var(--primary-green);
+    }
+}
+
+@media (max-width: 1000px) {
+    .studio__stats, .studio__grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .studio__intro, .studio__story, .studio__culture {
+        gap: var(--size-md);
+    }
+
+    .studio__culture {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .studio__intro, .studio__story {
+        grid-template-columns: 1fr;
+        gap: var(--size-sm);
+    }
+}
+
+@media (max-width: 540px) {
+    .studio__grid, .culture__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .studio__stats li {
+        padding-left: var(--size-xxs);
+    }
+}
