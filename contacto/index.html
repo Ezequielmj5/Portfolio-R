@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Vanta Creative Studio</title>
+    <meta name="description" content="Cuéntanos tu idea para un disco, videoclip o gira. Contacta al estudio y prepara una propuesta de proyecto.">
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="shortcut icon" href="../media/vanta_tab_icon_transparent.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css">
+
+    <!-- Vista previa al compartir el enlace. -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Vanta Creative Studio">
+    <meta property="og:title" content="Contacto | Vanta Creative Studio">
+    <meta property="og:description" content="Cuéntanos tu idea para un disco, videoclip o gira. Contacta al estudio y prepara una propuesta de proyecto.">
+</head>
+
+<body id="inicio">
+    <header class="header">
+        <a class="header__brand" href="../index.html">
+            <img class="header__logo" src="../media/vanta_logo.svg" alt="Vanta Creative Studio, inicio">
+        </a>
+
+        <nav class="header__nav" aria-label="Principal">
+            <ul class="header__menu">
+                <li><a class="menu__link" href="../trabajo/index.html">Trabajo</a></li>
+                <li><a class="menu__link" href="../servicios/index.html">Servicios</a></li>
+                <li><a class="menu__link" href="../procesos/index.html">Procesos</a></li>
+                <li><a class="menu__link" href="../testimonios/index.html">Testimonios</a></li>
+                <li><a class="menu__link" href="../sobre-nosotros/index.html">Sobre nosotros</a></li>
+            </ul>
+        </nav>
+
+        <p class="header__status"><strong>Live stage</strong> / Tour 25</p>
+
+        <a class="btn btn-green header__cta" href="#proyecto">
+            Book a tour <i class="ri-arrow-right-long-fill" aria-hidden="true"></i>
+        </a>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <div class="contact__intro block">
+                <div>
+                    <small class="kicker">// Contacto y reservas</small>
+                    <h1>Hablemos de tu próximo <span class="accent">álbum</span> o <span class="accent-purple">gira</span></h1>
+                    <p>Cuéntanos qué estás preparando, qué sonido tiene y cuándo sale. Con eso ya podemos
+                        empezar a imaginar cómo se va a ver.</p>
+                </div>
+                <div class="contact__status">
+                    <small class="kicker">Red de producción</small>
+                    <p>CDMX / Londres / Los Ángeles</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="proyecto">
+            <div class="contact__block block">
+                <form class="contact__form" action="mailto:booking@vanta.studio" method="post" enctype="text/plain">
+                    <div>
+                        <h2>Cuéntanos sobre tu proyecto musical</h2>
+                        <p>Los campos con * son obligatorios.</p>
+                    </div>
+
+                    <div class="contact__row">
+                        <div class="contact__field">
+                            <label for="nombre">01 / Nombre completo y rol *</label>
+                            <input id="nombre" name="Nombre y rol" type="text" placeholder="Alex Díaz, artista" required>
+                        </div>
+                        <div class="contact__field">
+                            <label for="correo">02 / Correo electrónico *</label>
+                            <input id="correo" name="Correo" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="contact__field">
+                        <label for="artista">03 / Artista, banda o sello *</label>
+                        <input id="artista" name="Artista" type="text" placeholder="Nombre del proyecto musical" required>
+                    </div>
+
+                    <fieldset>
+                        <legend>04 / ¿Qué servicios necesitas?</legend>
+                        <div class="contact__options">
+                            <label>
+                                <input type="checkbox" name="Servicio" value="Visuales de escenario y tour">
+                                Visuales de escenario y tour
+                            </label>
+                            <label>
+                                <input type="checkbox" name="Servicio" value="Identidad de álbum y vinilo">
+                                Identidad de álbum y vinilo
+                            </label>
+                            <label>
+                                <input type="checkbox" name="Servicio" value="Dirección de arte y videoclip">
+                                Dirección de arte y videoclip
+                            </label>
+                            <label>
+                                <input type="checkbox" name="Servicio" value="Merch de gira y streetwear">
+                                Merch de gira y streetwear
+                            </label>
+                            <label>
+                                <input type="checkbox" name="Servicio" value="Dirección creativa integral">
+                                Dirección creativa integral
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>05 / Presupuesto estimado en USD</legend>
+                        <div class="contact__options contact__budget">
+                            <label><input type="radio" name="Presupuesto USD" value="Menos de 15k">&lt; 15k</label>
+                            <label><input type="radio" name="Presupuesto USD" value="15k - 40k">15k – 40k</label>
+                            <label><input type="radio" name="Presupuesto USD" value="40k - 80k">40k – 80k</label>
+                            <label><input type="radio" name="Presupuesto USD" value="Más de 80k">&gt; 80k</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="contact__field">
+                        <label for="mensaje">06 / Descripción y fechas clave *</label>
+                        <textarea id="mensaje" name="Mensaje" rows="6" required
+                            placeholder="Cuéntanos tu idea, las fechas de ensayo y de estreno. Puedes incluir un enlace a tu música."></textarea>
+                    </div>
+
+                    <p>Se abrirá tu aplicación de correo para que revises y envíes el mensaje.</p>
+                    <button class="btn btn-green btn--lg" type="submit">
+                        Preparar correo <i class="ri-arrow-right-long-fill" aria-hidden="true"></i>
+                    </button>
+                </form>
+
+                <aside class="contact__side" aria-label="Información de contacto">
+                    <div class="contact__info">
+                        <h2>Contacto directo</h2>
+                        <p>Si ya tienes un brief, envíanoslo por correo con el nombre del artista y la fecha de estreno.</p>
+                        <a href="mailto:booking@vanta.studio">booking@vanta.studio <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                    </div>
+
+                    <div class="contact__info">
+                        <small class="kicker">// Sesión de 20 min</small>
+                        <h2>Diagnóstico de rider</h2>
+                        <p>Revisemos con tu equipo la ficha técnica del recinto y las pantallas disponibles para el show.</p>
+                        <a href="mailto:booking@vanta.studio?subject=Diagn%C3%B3stico%20de%20rider">
+                            Solicitar llamada <i class="ri-arrow-right-long-line" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="contact__info">
+                        <h2>Estudio Vanta</h2>
+                        <p>Roma Norte, Ciudad de México</p>
+                        <a href="../sobre-nosotros/index.html">Conoce al equipo <i class="ri-arrow-right-long-line" aria-hidden="true"></i></a>
+                    </div>
+
+                    <div class="contact__info" id="preguntas">
+                        <h2>Preguntas frecuentes</h2>
+                        <details open>
+                            <summary>¿En qué formato entregan los visuales?</summary>
+                            <p>Ajustamos el formato, la resolución y la velocidad de fotogramas al sistema de reproducción y al mapa de pantallas del recinto.</p>
+                        </details>
+                        <details>
+                            <summary>¿Cuándo debo escribirles antes del ensayo?</summary>
+                            <p>En cuanto tengas una fecha tentativa. Reservamos tiempo para la propuesta, los ajustes y la prueba técnica antes del primer ensayo.</p>
+                        </details>
+                        <details>
+                            <summary>¿Cómo manejo la música inédita?</summary>
+                            <p>Si necesitas un acuerdo de confidencialidad, pídelo en el primer correo y espera a firmarlo antes de compartir material inédito.</p>
+                        </details>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="block">
+            <div class="footer__columns">
+                <div>
+                    <a href="../index.html">
+                        <img class="footer__logo" src="../media/vanta_logo.svg" alt="Vanta Creative Studio, inicio">
+                    </a>
+                    <p>Estudio de dirección creativa, diseño de álbumes y escenografía para artistas musicales.</p>
+                    <small class="footer__locations">Londres / Ciudad de México / Los Ángeles</small>
+                </div>
+
+                <div>
+                    <h3>Producción de gira</h3>
+                    <ul class="footer__services">
+                        <li><a href="../servicios/index.html#escenografia">Pantallas LED <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
+                        <li><a href="../procesos/index.html#etapa-3">Luces y sincronización <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
+                        <li><a href="../servicios/index.html#merch">Merch de gira <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
+                        <li><a href="../contacto/index.html#preguntas">Preguntas técnicas <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div>
+
+                <nav aria-label="Mapa del sitio">
+                    <h3>Mapa de ruta</h3>
+                    <ul>
+                        <li><a href="../trabajo/index.html">Trabajo</a></li>
+                        <li><a href="../servicios/index.html">Servicios</a></li>
+                        <li><a href="../procesos/index.html">Procesos</a></li>
+                        <li><a href="../testimonios/index.html">Testimonios</a></li>
+                        <li><a href="../sobre-nosotros/index.html">Sobre nosotros</a></li>
+                        <li><a href="../contacto/index.html">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <div>
+                    <h3>Backstage Dispatch</h3>
+                    <p>Recibe bocetos, pruebas de escenario y notas de producción.</p>
+                    <form class="footer__dispatch" action="mailto:booking@vanta.studio?subject=Backstage%20Dispatch" method="post" enctype="text/plain">
+                        <input type="email" name="Suscripción" placeholder="Tu correo" aria-label="Correo para el boletín" required>
+                        <button class="btn btn-green" type="submit">Unirse</button>
+                    </form>
+                    <small>Solicita el alta desde tu correo</small>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <small>© 2025 Vanta Creative Studio</small>
+                <a href="mailto:booking@vanta.studio">booking@vanta.studio</a>
+                <a href="#inicio">Volver arriba ↑</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

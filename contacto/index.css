@@ -1,0 +1,213 @@
+/* Contacto */
+
+.contact__intro, .contact__block {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--size-md);
+    max-width: var(--size-block);
+}
+
+.contact__intro {
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.contact__intro h1 {
+    max-width: 7em;
+    font-size: clamp(2.75rem, 6vw, 5rem);
+}
+
+.contact__intro p {
+    max-width: 36rem;
+}
+
+.contact__status {
+    max-width: 100%;
+    width: 17rem;
+    flex-shrink: 0;
+    padding: var(--size-sm);
+    background-color: var(--color-bg-alt);
+    border: 1px solid var(--primary-green);
+}
+
+.contact__status p {
+    margin-top: var(--size-xxs);
+    font: var(--font-mono);
+    text-transform: uppercase;
+}
+
+/* Formulario de proyecto */
+
+.contact__form, .contact__info {
+    padding: var(--size-md);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+}
+
+.contact__form {
+    width: 62%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    border-top: 2px solid var(--secondary-purple);
+}
+
+.contact__form h2, .contact__info h2 {
+    font: var(--font-h3);
+    margin-bottom: var(--size-xxs);
+}
+
+.contact__form p, .contact__info p {
+    font-size: .9375rem;
+    color: var(--color-muted);
+}
+
+.contact__row, .contact__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--size-sm);
+}
+
+.contact__row .contact__field {
+    flex: 1 1 13rem;
+    min-width: 0;
+}
+
+.contact__field label, .contact__form legend {
+    display: block;
+    margin-bottom: var(--size-xs);
+    font: var(--font-mono);
+    color: var(--primary-green);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+}
+
+.contact__field input, .contact__field textarea {
+    width: 100%;
+    padding: .875rem;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    font-size: 1rem;
+
+    &:focus {
+        outline: 1px solid var(--primary-green);
+    }
+}
+
+.contact__field textarea {
+    display: block;
+    resize: vertical;
+}
+
+.contact__form fieldset {
+    min-width: 0;
+    border: none;
+}
+
+.contact__options {
+    gap: var(--size-xxs);
+}
+
+.contact__options label {
+    flex: 1 1 13rem;
+    display: flex;
+    align-items: center;
+    gap: var(--size-xxs);
+    padding: .875rem;
+    font-size: .875rem;
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    cursor: pointer;
+
+    &:hover, &:focus-within {
+        border-color: var(--primary-green);
+    }
+}
+
+.contact__options input {
+    accent-color: var(--primary-green);
+}
+
+.contact__budget label {
+    flex: 1 1 6rem;
+    justify-content: center;
+    padding: var(--size-sm) var(--size-xxs);
+    font: var(--font-mono);
+    white-space: nowrap;
+
+    &:has(input:checked) {
+        background-color: var(--primary-green);
+        color: var(--color-dark);
+    }
+}
+
+.contact__form .btn {
+    white-space: normal;
+    cursor: pointer;
+}
+
+/* Información del estudio */
+
+.contact__side {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm);
+}
+
+.contact__info {
+    padding: 1.5rem;
+}
+
+.contact__info .kicker {
+    display: block;
+    margin-bottom: var(--size-sm);
+}
+
+.contact__info a {
+    display: inline-block;
+    margin-top: var(--size-sm);
+    color: var(--primary-green);
+    overflow-wrap: anywhere;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.contact__info details {
+    padding: var(--size-sm) 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.contact__info summary {
+    cursor: pointer;
+    font-weight: 600;
+
+    &:hover {
+        color: var(--primary-green);
+    }
+}
+
+.contact__info details p {
+    margin-top: var(--size-xs);
+}
+
+@media (max-width: 900px) {
+    .contact__intro, .contact__block {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact__form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 540px) {
+    .contact__form, .contact__info {
+        padding: var(--size-sm);
+    }
+}
