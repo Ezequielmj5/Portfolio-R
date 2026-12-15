@@ -1,31 +1,9 @@
-/* Filtros del portafolio */
-
-.work {
-    padding-top: var(--size-md);
-}
-
-/* Ocultamos los proyectos que no pertenecen a la categoría elegida. */
-#giras:checked ~ .work__projects .project:not(.project--tour),
-#identidad:checked ~ .work__projects .project:not(.project--album),
-#arte:checked ~ .work__projects .project:not(.project--art),
-#tienda:checked ~ .work__projects .project:not(.project--merch) {
-    display: none;
-}
-
-#identidad:checked ~ .work__projects .project--album,
-#arte:checked ~ .work__projects .project--art,
-#tienda:checked ~ .work__projects .project--merch {
-    max-width: 40rem;
-    margin: 0 auto;
-}
-
 /* Proyectos */
 
 .work__projects {
     display: flex;
     flex-wrap: wrap;
     gap: var(--size-sm);
-    margin-top: var(--size-md);
 }
 
 .project {

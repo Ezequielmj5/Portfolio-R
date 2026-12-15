@@ -52,124 +52,110 @@
             </div>
         </section>
 
-        <section class="section work filters" aria-label="Proyectos">
-            <div class="block">
-                <!-- Cada opción muestra los trabajos de una disciplina. -->
-                <input type="radio" name="categoria" id="todos" checked>
-                <label for="todos">Todos</label>
-                <input type="radio" name="categoria" id="giras">
-                <label for="giras">Giras y festivales</label>
-                <input type="radio" name="categoria" id="identidad">
-                <label for="identidad">Identidad visual</label>
-                <input type="radio" name="categoria" id="arte">
-                <label for="arte">Dirección de arte</label>
-                <input type="radio" name="categoria" id="tienda">
-                <label for="tienda">Merch</label>
-
-                <div class="work__projects">
-                    <article class="project project--featured project--tour" id="nsqk">
-                        <div class="project__image">
-                            <img src="../media/proyecto-nsqk.webp" alt="NSQK cantando ante una pantalla LED entre destellos de luz roja y azul">
-                            <small>Proyecto destacado</small>
+        <section class="section" aria-label="Proyectos">
+            <div class="work__projects block">
+                <article class="project project--featured" id="nsqk">
+                    <div class="project__image">
+                        <img src="../media/proyecto-nsqk.webp" alt="NSQK cantando ante una pantalla LED entre destellos de luz roja y azul">
+                        <small>Proyecto destacado</small>
+                    </div>
+                    <div class="project__content">
+                        <div>
+                            <small class="kicker">// Escenografía y visuales en vivo</small>
+                            <h2>NSQK — «ROY» World Tour 2024</h2>
+                            <p>El escenario se convierte en una señal de radio que cambia de frecuencia con cada canción.
+                                Las imágenes se fragmentan en las pantallas y los destellos de luz marcan el paso de
+                                un tema a otro.</p>
                         </div>
-                        <div class="project__content">
+                        <dl class="project__data">
                             <div>
-                                <small class="kicker">// Escenografía y visuales en vivo</small>
-                                <h2>NSQK — «ROY» World Tour 2024</h2>
-                                <p>El escenario se convierte en una señal de radio que cambia de frecuencia con cada canción.
-                                    Las imágenes se fragmentan en las pantallas y los destellos de luz marcan el paso de
-                                    un tema a otro.</p>
+                                <dt>Artista</dt>
+                                <dd>NSQK</dd>
                             </div>
-                            <dl class="project__data">
-                                <div>
-                                    <dt>Artista</dt>
-                                    <dd>NSQK</dd>
-                                </div>
-                                <div>
-                                    <dt>Formato</dt>
-                                    <dd>Gira internacional</dd>
-                                </div>
-                                <div>
-                                    <dt>Diseño</dt>
-                                    <dd>Escenario y luces</dd>
-                                </div>
-                                <div>
-                                    <dt>Contenido</dt>
-                                    <dd>Visuales LED</dd>
-                                </div>
-                            </dl>
-                        </div>
-                        <a class="project__link" href="../servicios/index.html#escenografia">Ver servicio de escenografía
-                            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                    </article>
+                            <div>
+                                <dt>Formato</dt>
+                                <dd>Gira internacional</dd>
+                            </div>
+                            <div>
+                                <dt>Diseño</dt>
+                                <dd>Escenario y luces</dd>
+                            </div>
+                            <div>
+                                <dt>Contenido</dt>
+                                <dd>Visuales LED</dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <a class="project__link" href="../servicios/index.html#escenografia">Ver servicio de escenografía
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </article>
 
-                    <article class="project project--album" id="synthetic-echoes">
-                        <div class="project__image">
-                            <img src="../media/servicio-albumes.webp" alt="Portada de Synthetic Echoes junto al vinilo" loading="lazy">
-                            <small>Identidad visual</small>
-                        </div>
-                        <div class="project__content">
-                            <h3>Aethel — Synthetic Echoes</h3>
-                            <p>Una ciudad de neón para un disco de electrónica ambiental. La paleta de la portada
-                                se extiende al interior de la funda y a las piezas de lanzamiento.</p>
-                        </div>
-                        <a class="project__link" href="../servicios/index.html#albumes">Diseño de álbumes
-                            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                    </article>
+                <article class="project project--album" id="synthetic-echoes">
+                    <div class="project__image">
+                        <img src="../media/servicio-albumes.webp" alt="Portada de Synthetic Echoes junto al vinilo" loading="lazy">
+                        <small>Identidad visual</small>
+                    </div>
+                    <div class="project__content">
+                        <h3>Aethel — Synthetic Echoes</h3>
+                        <p>Una ciudad de neón para un disco de electrónica ambiental. La paleta de la portada
+                            se extiende al interior de la funda y a las piezas de lanzamiento.</p>
+                    </div>
+                    <a class="project__link" href="../servicios/index.html#albumes">Diseño de álbumes
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </article>
 
-                    <article class="project project--wide project--tour" id="tyler">
-                        <div class="project__image">
-                            <img src="../media/proyecto-tyler.webp" alt="Tyler, The Creator en el escenario de Camp Flog Gnaw con una feria de fondo" loading="lazy">
-                            <small>Escenario principal</small>
-                        </div>
-                        <div class="project__content">
-                            <h3>Tyler, The Creator — Camp Flog Gnaw Carnival</h3>
-                            <p>Un motel de colores pastel, una rueda de la fortuna y letreros de feria. Las estructuras
-                                inflables del escenario principal forman el barrio ficticio que recorre Tyler durante el concierto.</p>
-                        </div>
-                        <a class="project__link" href="../servicios/index.html#escenografia">Escenografía para festivales
-                            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                    </article>
+                <article class="project project--wide" id="tyler">
+                    <div class="project__image">
+                        <img src="../media/proyecto-tyler.webp" alt="Tyler, The Creator en el escenario de Camp Flog Gnaw con una feria de fondo" loading="lazy">
+                        <small>Escenario principal</small>
+                    </div>
+                    <div class="project__content">
+                        <h3>Tyler, The Creator — Camp Flog Gnaw Carnival</h3>
+                        <p>Un motel de colores pastel, una rueda de la fortuna y letreros de feria. Las estructuras
+                            inflables del escenario principal forman el barrio ficticio que recorre Tyler durante el concierto.</p>
+                    </div>
+                    <a class="project__link" href="../servicios/index.html#escenografia">Escenografía para festivales
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </article>
 
-                    <article class="project project--merch" id="merch">
-                        <div class="project__image">
-                            <img src="../media/servicio-merch.webp" alt="Camisetas y bolsas de Aurora Vox en el puesto de la gira" loading="lazy">
-                            <small>Merch</small>
-                        </div>
-                        <div class="project__content">
-                            <h3>Aurora Vox — Echoes &amp; Shadows</h3>
-                            <p>El trazo de un lobo identifica la colección de la gira en camisetas, sudaderas y bolsas de tela.</p>
-                        </div>
-                        <a class="project__link" href="../servicios/index.html#merch">Diseño de merch
-                            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                    </article>
+                <article class="project" id="merch">
+                    <div class="project__image">
+                        <img src="../media/servicio-merch.webp" alt="Camisetas y bolsas de Aurora Vox en el puesto de la gira" loading="lazy">
+                        <small>Merch</small>
+                    </div>
+                    <div class="project__content">
+                        <h3>Aurora Vox — Echoes &amp; Shadows</h3>
+                        <p>El trazo de un lobo identifica la colección de la gira en camisetas, sudaderas y bolsas de tela.</p>
+                    </div>
+                    <a class="project__link" href="../servicios/index.html#merch">Diseño de merch
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </article>
 
-                    <article class="project project--art" id="videoclip">
-                        <div class="project__image">
-                            <img src="../media/servicio-direccion-arte.webp" alt="Rodaje de un videoclip en un callejón iluminado por neones" loading="lazy">
-                            <small>Dirección de arte</small>
-                        </div>
-                        <div class="project__content">
-                            <h3>The Night Eclipse</h3>
-                            <p>Los reflejos del suelo y las luces de neón convierten el set de la banda en una calle de madrugada.</p>
-                        </div>
-                        <a class="project__link" href="../servicios/index.html#direccion-arte">Dirección de videoclips
-                            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                    </article>
+                <article class="project" id="videoclip">
+                    <div class="project__image">
+                        <img src="../media/servicio-direccion-arte.webp" alt="Rodaje de un videoclip en un callejón iluminado por neones" loading="lazy">
+                        <small>Dirección de arte</small>
+                    </div>
+                    <div class="project__content">
+                        <h3>The Night Eclipse</h3>
+                        <p>Los reflejos del suelo y las luces de neón convierten el set de la banda en una calle de madrugada.</p>
+                    </div>
+                    <a class="project__link" href="../servicios/index.html#direccion-arte">Dirección de videoclips
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </article>
 
-                    <article class="project project--tour" id="escenario">
-                        <div class="project__image">
-                            <img src="../media/hero-tour-visuals.webp" alt="Concierto de Aurora con haces de luz azul cruzando el recinto" loading="lazy">
-                            <small>Gira</small>
-                        </div>
-                        <div class="project__content">
-                            <h3>Aurora — Spectra Tour</h3>
-                            <p>Las líneas de las pantallas se prolongan sobre el público con haces de luz que cruzan la arena.</p>
-                        </div>
-                        <a class="project__link" href="../servicios/index.html#escenografia">Visuales en vivo
-                            <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
-                    </article>
-                </div>
+                <article class="project" id="escenario">
+                    <div class="project__image">
+                        <img src="../media/hero-tour-visuals.webp" alt="Concierto de Aurora con haces de luz azul cruzando el recinto" loading="lazy">
+                        <small>Gira</small>
+                    </div>
+                    <div class="project__content">
+                        <h3>Aurora — Spectra Tour</h3>
+                        <p>Las líneas de las pantallas se prolongan sobre el público con haces de luz que cruzan la arena.</p>
+                    </div>
+                    <a class="project__link" href="../servicios/index.html#escenografia">Visuales en vivo
+                        <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </article>
             </div>
         </section>
 
@@ -199,7 +185,6 @@
                         <li><a href="../servicios/index.html#escenografia">Pantallas LED <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
                         <li><a href="../procesos/index.html#etapa-3">Luces y sincronización <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
                         <li><a href="../servicios/index.html#merch">Merch de gira <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
-                        <li><a href="../contacto/index.html#preguntas">Preguntas técnicas <i class="ri-arrow-right-line" aria-hidden="true"></i></a></li>
                     </ul>
                 </div>
 

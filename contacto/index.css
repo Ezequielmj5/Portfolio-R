@@ -161,11 +161,6 @@
     padding: 1.5rem;
 }
 
-.contact__info .kicker {
-    display: block;
-    margin-bottom: var(--size-sm);
-}
-
 .contact__info a {
     display: inline-block;
     margin-top: var(--size-sm);
@@ -175,24 +170,6 @@
     &:hover {
         text-decoration: underline;
     }
-}
-
-.contact__info details {
-    padding: var(--size-sm) 0;
-    border-bottom: 1px solid var(--color-border);
-}
-
-.contact__info summary {
-    cursor: pointer;
-    font-weight: 600;
-
-    &:hover {
-        color: var(--primary-green);
-    }
-}
-
-.contact__info details p {
-    margin-top: var(--size-xs);
 }
 
 @media (max-width: 900px) {

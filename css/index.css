@@ -568,23 +568,19 @@
     }
 }
 
-.booking__links {
+.booking__info {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: var(--size-sm);
     margin-top: var(--size-lg);
 
-    a {
+    span {
         font: var(--font-mono);
         text-transform: uppercase;
         border: 1px solid var(--secondary-purple);
         padding: var(--size-xs);
         background-color: var(--color-bg);
-
-        &:hover {
-            border-color: var(--primary-green);
-        }
     }
 }
 
@@ -623,7 +619,7 @@
         gap: var(--size-sm);
     }
 
-    .section__action, .booking__links {
+    .section__action, .booking__info {
         margin-top: var(--size-md);
     }
 
